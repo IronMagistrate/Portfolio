@@ -42,3 +42,6 @@ next-env.d.ts
 
 # Private CV (Word version has the phone number); the public PDF lives in public/
 /cv/
+
+# Local Claude Code / editor config (kept on this machine only)
+/.claude/
